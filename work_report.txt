@@ -1,0 +1,6 @@
+http:localhost:6080
+访问这个端口可以看到容器内的桌面式界面，通过
+python get_faces-from_camera_tkinter.py 的命令启动应用界面来导入人脸。
+
+
+选择modelscope中的说话人确认模型，CAM++出现的modelscope与datasets包管理冲突，有待解决
